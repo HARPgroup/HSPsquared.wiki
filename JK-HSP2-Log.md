@@ -1,4 +1,4 @@
-### work session 9/7/22
+### Work Session 9/7/22
 
 - `def _hydr_(ui, ts, COLIND, OUTDGT, rowsFT, funct, Olabels, OVOLlabels, specactions):`
 - `def specl(uci, ts, step, specactions):`
