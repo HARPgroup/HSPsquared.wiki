@@ -1,10 +1,10 @@
-### Work Session 9/7/22
+### Work Session 9/7/22:
 
 - `def _hydr_(ui, ts, COLIND, OUTDGT, rowsFT, funct, Olabels, OVOLlabels, specactions):`
 - `def specl(uci, ts, step, specactions):`
 - `def _specl_(uci, ts, step, specactions):`
 
-### Week of 9/12/22
+### Week of 9/12/22:
 #### HSP2 flowchart (incomplete)
 ![HSP2_flowchart_2](https://user-images.githubusercontent.com/29379385/190010120-f03febb7-8f6f-45e0-8198-7622abbbeef9.png)
 
@@ -29,7 +29,7 @@
   - I project they will have the whole set of hydrology metrics integrated next week. :)
 
 
-### Work Session 9/14/22
+### Work Session 9/14/22:
 
 - Running `jk_tester.py`
    - `nano /usr/local/bin/hsp2`
