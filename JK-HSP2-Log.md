@@ -1,3 +1,10 @@
+### work session 9/7/22
+
+- `def _hydr_(ui, ts, COLIND, OUTDGT, rowsFT, funct, Olabels, OVOLlabels, specactions):`
+- `def specl(uci, ts, step, specactions):`
+- `def _specl_(uci, ts, step, specactions):`
+
+
 ### HSP2 flowchart (incomplete)
 ![HSP2_flowchart_2](https://user-images.githubusercontent.com/29379385/190010120-f03febb7-8f6f-45e0-8198-7622abbbeef9.png)
 
