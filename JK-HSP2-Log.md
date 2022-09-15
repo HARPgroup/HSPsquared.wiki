@@ -9,7 +9,7 @@
 ![HSP2_flowchart_2](https://user-images.githubusercontent.com/29379385/190010120-f03febb7-8f6f-45e0-8198-7622abbbeef9.png)
 
 
-### Questions:
+#### Questions:
 - I'm having trouble loading any modules on deq1 (deq3)
    - pandas, h5py etc. 
    - spent time adjusting where python looks for the python/module installation
