@@ -84,7 +84,7 @@
    - Had to do the following within this new directory 
       - `chmod g+w * -R` aka change group to writable recursive (for all files and directories under that directory)
       - `chgrp modelers * -R`
-   - Set up test for `PL3_5250_0001`
+   - Set up test for `PL3_5250_0001` (Occoquan Main Dam watershed)
       - we know this one has pretty big values 
       - uci and wdm files copied over
          - `PL3_5250_0001.uci`
