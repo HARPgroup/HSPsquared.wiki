@@ -93,3 +93,6 @@
          - `ps_sep_div_ams_hsp2_2022_PL3_5250_0001.wdm` (This is where the withdrawals are, the avg is ~51 cfs or mgd?)
          - `PL3_5250_0001.wdm`
       - Modified the date range of the simulation at the top of `PL3_5250_0001.uci` to `START 2001/01/01 END 2001/12/31`
+
+### Work Session 9/21/22:
+- 
