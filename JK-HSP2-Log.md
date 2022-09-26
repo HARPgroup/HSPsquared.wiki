@@ -159,3 +159,7 @@
    - Another option is have a function that loads things from `ts`
 - One next step: want to spend time looking at those things that get set at the bottom of loop in HYDR.py
    - what do those look like in the .h5 file?
+
+
+### Week of 9/26/22:
+-
