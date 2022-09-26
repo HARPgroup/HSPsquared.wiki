@@ -117,3 +117,45 @@
    - We will blank the `outdgt` and then set it ourselves
    - We will zero it even though we don’t really need to, because we’ll be setting it in the `specl` process anyway
    - Right now it’s just helpful to run with some `outdgt` in there for testing
+
+### Work Session 9/23/22
+
+- Check for changing values in the H5
+   - Set `OUTDGT 2` aka `DIVA` and see what happens
+   - Get with HARP on these items as-needed
+- The `RCHRES` gets sent to `hydr`
+- steps rows, nexits columns
+- Strategy 
+   - We want to be modifying the `ts`
+   - We want to choose the one that gets used in the equations, if we can just pass in `ts` and modify `ts['OUTDGT'][step]`, then we’re good
+   - Want to minimize passing in other variables if we can
+- See ~line 73 in HYDR.py: `OUTDGT` comes from `ts`
+- Way to print all keys in `ts`?
+   - See `print(names)` ~ line 75 of HYDR.py
+   - Example for printing all keys in a .h5:
+   
+```
+   import h5py
+   filename = "PL3_5250_0001.h5"
+   
+   with h5py.File(filename, "r") as f:
+      # Print all root level object names (aka keys) 
+      # these can be group or dataset names 
+      print("Keys: %s" % f.keys())
+```
+
+- In the uci, `DIVA` comes out at `OUTDGT2` the other is `OUTDGT1`
+- Now in the hydr routine:
+   - Did the code do anything with the lowercase `outdgt`?
+   - Did it do anything with a manually set 99 value?
+- Note: we look at `step-1` because the withdrawal stuff gets executed _before_ the river channel stuff. SO the flow in the stream is 0 for the current time step, therefore you have to look at the previous time step
+   - And that’s not unrealistic since withdrawers typically look at the gage reading from the previous day to base their withdrawals
+- Findings: 
+   - `O` and and `RO` are influenced by what `outdgt` is through the `demand()` function
+   - See below ~line 477 in HYDR.py for where those things get set based on the lowercase vars at the end of the loop. See `# HYDR`
+   - We found that modifying `OUTDGT2` in `t`s does **not** automatically alter `outdgt`
+- One option:
+   - Pass `OUTDGT` to the `specl` function
+   - Another option is have a function that loads things from `ts`
+- One next step: want to spend time looking at those things that get set at the bottom of loop in HYDR.py
+   - what do those look like in the .h5 file?
