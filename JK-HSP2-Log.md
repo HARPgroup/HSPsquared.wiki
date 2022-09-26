@@ -94,5 +94,26 @@
          - `PL3_5250_0001.wdm`
       - Modified the date range of the simulation at the top of `PL3_5250_0001.uci` to `START 2001/01/01 END 2001/12/31`
 
-### Work Session 9/21/22:
-- 
+### Work Session 9/21/22
+
+- Do a comparison where we manipulate the withdrawal by a lot, and one where we manipulate it zero
+   - Then see what the data looks like in the .h5 file to see if this approach works
+   - Set up the `outdgt` (the variables that represent withdrawals)
+      - Because really we want to tell it what the withdrawal is and then have it do the management of the withdrawal
+- `outdgt` is an array - it supports 3 potential values
+- We think:
+   - `OUTDGT 1` is `DIVR`
+   - `OUTDGT 2` is `DIVA`
+- We’ll pass the equations and lookups into `_specl_()`
+   - Within `_specl_()` the objects will do their thing and then it’ll log the value to `outdgt`
+   - We don’t know where the objects will ultimately come into play BUT for our draft testing purposes, objects will be instantiated within `specl`
+   - The objects will say “What value am I setting and how am I setting it”
+- In the old model it uses a broadcast to handle the withdrawal
+   - We’ll alter that so the river object reads the withdrawal value for all the things contained within it and then sums them
+ - River Withdrawal Model
+    - This is the idea (but probably a little premature without understanding how the mechanics of the model work): https://github.com/HARPgroup/HSPsquared/issues/27
+    - I’ll keep investigating this, How things get modified etc.
+- Method
+   - We will blank the `outdgt` and then set it ourselves
+   - We will zero it even though we don’t really need to, because we’ll be setting it in the `specl` process anyway
+   - Right now it’s just helpful to run with some `outdgt` in there for testing
