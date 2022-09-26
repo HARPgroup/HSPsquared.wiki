@@ -1,34 +1,3 @@
-### Work Session 9/7/22:
-
-- `def _hydr_(ui, ts, COLIND, OUTDGT, rowsFT, funct, Olabels, OVOLlabels, specactions):`
-- `def specl(uci, ts, step, specactions):`
-- `def _specl_(uci, ts, step, specactions):`
-
-### Week of 9/12/22:
-#### HSP2 flowchart (incomplete)
-![HSP2_flowchart_2](https://user-images.githubusercontent.com/29379385/190010120-f03febb7-8f6f-45e0-8198-7622abbbeef9.png)
-
-
-#### Questions:
-- I'm having trouble loading any modules on deq1 (deq3)
-   - pandas, h5py etc. 
-   - spent time adjusting where python looks for the python/module installation
-  - hsp2 was having no trouble loading them the last time I ran the model. Check the installation issue: #9
-- Where do the different model objects come in to the sequence? https://github.com/HARPgroup/HSPsquared/issues/7
-  - We don't know yet. Objects *may* be an enhancement to the `specl` facility from the original model, but it may be more appropriate to make them a separate module but we are using this issue to scope that out.
-- When does the demand() function come into play? (located in HYDR.py)
-  - `demand()` appears to get arguments pertaining to OUTDGT, hence, I _think_ that anything that alters `OUTDGT` will influence the processing of `demand()`, but a primary purpose of this scoping is to determine precisely how that works.
-- Is OUTDGT different from the withdrawal parameter that will be in the `specactions` dictionary?
-  - OUTDGT will be *set* by specl entities.
-- Where will the parser come into the sequence? 
-  - The parser is at the very beginning when we run `hsp2 import_uci`. Check the parser issue for detail. https://github.com/respec/HSPsquared/issues/99
-  - it may be a good idea to merge the parser branch into your development branch. It doesn't work, but it dorsn't break anything and it does tie the different functions together.
-- Is the HARP hydr CSV the input to `specactions = {}`? https://github.com/HARPgroup/HARParchive/issues/536#issuecomment-1245729144
-  - `specactions` is populated when the UCI is read. See https://github.com/respec/HSPsquared/issues/99
-- Would be good to have an easy way to visualize model results of test runs (using one of the HARP scripts): https://github.com/HARPgroup/HARParchive/issues/505
-  - I project they will have the whole set of hydrology metrics integrated next week. :)
-
-
 ### Work Session 9/14/22:
 
 - Running `jk_tester.py`
@@ -94,5 +63,32 @@
          - `PL3_5250_0001.wdm`
       - Modified the date range of the simulation at the top of `PL3_5250_0001.uci` to `START 2001/01/01 END 2001/12/31`
 
-### Work Session 9/21/22:
-- 
+
+### Week of 9/12/22:
+#### HSP2 flowchart (incomplete)
+![HSP2_flowchart_2](https://user-images.githubusercontent.com/29379385/190010120-f03febb7-8f6f-45e0-8198-7622abbbeef9.png)
+
+#### Questions:
+- I'm having trouble loading any modules on deq1 (deq3)
+   - pandas, h5py etc. 
+   - spent time adjusting where python looks for the python/module installation
+  - hsp2 was having no trouble loading them the last time I ran the model. Check the installation issue: #9
+- Where do the different model objects come in to the sequence? https://github.com/HARPgroup/HSPsquared/issues/7
+  - We don't know yet. Objects *may* be an enhancement to the `specl` facility from the original model, but it may be more appropriate to make them a separate module but we are using this issue to scope that out.
+- When does the demand() function come into play? (located in HYDR.py)
+  - `demand()` appears to get arguments pertaining to OUTDGT, hence, I _think_ that anything that alters `OUTDGT` will influence the processing of `demand()`, but a primary purpose of this scoping is to determine precisely how that works.
+- Is OUTDGT different from the withdrawal parameter that will be in the `specactions` dictionary?
+  - OUTDGT will be *set* by specl entities.
+- Where will the parser come into the sequence? 
+  - The parser is at the very beginning when we run `hsp2 import_uci`. Check the parser issue for detail. https://github.com/respec/HSPsquared/issues/99
+  - it may be a good idea to merge the parser branch into your development branch. It doesn't work, but it dorsn't break anything and it does tie the different functions together.
+- Is the HARP hydr CSV the input to `specactions = {}`? https://github.com/HARPgroup/HARParchive/issues/536#issuecomment-1245729144
+  - `specactions` is populated when the UCI is read. See https://github.com/respec/HSPsquared/issues/99
+- Would be good to have an easy way to visualize model results of test runs (using one of the HARP scripts): https://github.com/HARPgroup/HARParchive/issues/505
+  - I project they will have the whole set of hydrology metrics integrated next week. :)
+
+### Work Session 9/7/22:
+
+- `def _hydr_(ui, ts, COLIND, OUTDGT, rowsFT, funct, Olabels, OVOLlabels, specactions):`
+- `def specl(uci, ts, step, specactions):`
+- `def _specl_(uci, ts, step, specactions):`
