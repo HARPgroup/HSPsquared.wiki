@@ -153,7 +153,7 @@
 - Findings: 
    - `O` and and `RO` are influenced by what `outdgt` is through the `demand()` function
    - See below ~line 477 in HYDR.py for where those things get set based on the lowercase vars at the end of the loop. See `# HYDR`
-   - We found that modifying `OUTDGT2` in `t`s does **not** automatically alter `outdgt`
+   - We found that modifying `OUTDGT2` in `ts` does **not** automatically alter `outdgt`
 - One option:
    - Pass `OUTDGT` to the `specl` function
    - Another option is have a function that loads things from `ts`
