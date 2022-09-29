@@ -209,6 +209,7 @@ Made it to _specl_()
 [83.55184937 -0.          0.        ]
 
 ```
+- Notice, `ro` is different for every step in the loop, even though its not explicitly called/set at the beginning of the loop
 
 
 
