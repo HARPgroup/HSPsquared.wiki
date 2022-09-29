@@ -181,7 +181,11 @@
 - Next steps: 
    - wrapping up coding of withdrawals
    - then next step is using real withdrawals & flowby and/or releases 
-
+- Investigations
+   - developed testing script jk_tester.R
+      - `cd /opt/model/HSPsquared/tests/testcbp/HSP2results`
+      - `Rscript jk_tester.R`
+   - Spent time getting oriented with the h5 structure
  
 
 
