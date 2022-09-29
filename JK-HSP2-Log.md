@@ -210,8 +210,17 @@ Made it to _specl_()
 
 ```
 - Notice, `ro` is different for every step in the loop, even though its not explicitly called/set at the beginning of the loop
-
-
-
-
+- manually setting `ro` to 99
+```
+ step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+96.18687265721383
+Made it to specl()
+Made it to _specl_()
+[-0.0, 99.0]
+[83.55184936523438, 83.55184936523438]
+[83.55184937 -0.          0.        ]
+```
+0 Verified that the values in `“RESULTS/RCHRES_R001/HYDR/table”` do in fact change, but not quite as expected 
 
