@@ -222,5 +222,5 @@ Made it to _specl_()
 [83.55184936523438, 83.55184936523438]
 [83.55184937 -0.          0.        ]
 ```
-0 Verified that the values in `“RESULTS/RCHRES_R001/HYDR/table”` do in fact change, but not quite as expected 
-
+- Verified that the values in `“RESULTS/RCHRES_R001/HYDR/table”` do in fact change, but not quite as expected 
+  - See the output files `HYDR_table_v1.csv` vs `HYDR_table_v2.csv` (this one used the `ro = 99`)
