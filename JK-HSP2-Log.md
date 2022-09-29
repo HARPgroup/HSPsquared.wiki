@@ -186,7 +186,7 @@
       - `cd /opt/model/HSPsquared/tests/testcbp/HSP2results`
       - `Rscript jk_tester.R`
    - Spent time getting oriented with the h5 structure
- 
+- `ro` is the first value in `OUTDGT` aka `OUTDGT1`
 
 
 
