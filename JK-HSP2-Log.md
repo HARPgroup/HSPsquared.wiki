@@ -166,6 +166,18 @@
    - See example for looking through the h5: https://github.com/HARPgroup/HSPsquared/issues/24#issuecomment-1258454652
 - Current Question: Does pass by reference work for timeseries table `ts`?
    - https://github.com/HARPgroup/HSPsquared/issues/12
+   - Need to check the .h5 file to confirm that the values get changed
+- Progress has been made on the parser 
+   -  psa branch pull request submitted to RSEPEC
+   - See:
+      - readUCI.py
+         - see line d =parseD(line, parse[‘SPEC-ACTIONS’
+         - uses ParseTable.csv 
+      - UCI.py: self.specactions defined
+      - hdf.py
+      - main.py: uci_obj = io_manager.read_uci() & specations = uci_objspecations
+ 
+
 
 
 
