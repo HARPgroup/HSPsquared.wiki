@@ -178,6 +178,9 @@
       - hdf.py
       - main.py: uci_obj = io_manager.read_uci() & specations = uci_objspecations
 - tip: use fgrep for investigating
+- Next steps: 
+   - wrapping up coding of withdrawals
+   - then next step is using real withdrawals & flowby and/or releases 
 
  
 
