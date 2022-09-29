@@ -164,6 +164,9 @@
 ### Week of 9/26/22:
 - `outdgt()` influences `O` and `RO` in the next time step through the `demand()` function
    - See example for looking through the h5: https://github.com/HARPgroup/HSPsquared/issues/24#issuecomment-1258454652
+- Current Question: Does pass by reference work for timeseries table `ts`?
+   - https://github.com/HARPgroup/HSPsquared/issues/12
+
 
 
 
