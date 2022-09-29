@@ -187,7 +187,28 @@
       - `Rscript jk_tester.R`
    - Spent time getting oriented with the h5 structure
 - `ro` is the first value in `OUTDGT` aka `OUTDGT1`
+```
+step:  431  of:  8760  steps
+Trying specl
+[73.66304779 -0.          0.        ]
+73.66304779049824
+Made it to specl()
+Made it to _specl_()
+[-0.0, 99.0]
+[73.66304779052734, 73.66304779052734]
+[73.66304779 -0.          0.        ]
 
+ step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+83.55184936523438
+Made it to specl()
+Made it to _specl_()
+[-0.0, 99.0]
+[83.55184936523438, 83.55184936523438]
+[83.55184937 -0.          0.        ]
+
+```
 
 
 
