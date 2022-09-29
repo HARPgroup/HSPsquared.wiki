@@ -168,6 +168,7 @@
    - https://github.com/HARPgroup/HSPsquared/issues/12
    - Need to check the .h5 file to confirm that the values get changed
 - Progress has been made on the parser 
+   - https://github.com/HARPgroup/HSPsquared/issues/24
    -  psa branch pull request submitted to RSEPEC
    - See:
       - readUCI.py
@@ -176,6 +177,7 @@
       - UCI.py: self.specactions defined
       - hdf.py
       - main.py: uci_obj = io_manager.read_uci() & specations = uci_objspecations
+- remember to use fgrep for searching 
  
 
 
