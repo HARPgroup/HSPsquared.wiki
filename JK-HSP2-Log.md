@@ -190,13 +190,13 @@
 ```
 step:  431  of:  8760  steps
 Trying specl
-[73.66304779 -0.          0.        ]
-73.66304779049824
+[73.66304779 -0.          0.        ] # print(OUTDGT[step, :])
+73.66304779049824 # print(ro)
 Made it to specl()
 Made it to _specl_()
-[-0.0, 99.0]
-[73.66304779052734, 73.66304779052734]
-[73.66304779 -0.          0.        ]
+[-0.0, 99.0] # print([OUTDGT2_save, ts['OUTDGT2'][step - 1] ])
+[73.66304779052734, 73.66304779052734] # print([OUTDGT1_save, ts['OUTDGT1'][step - 1] ])
+[73.66304779 -0.          0.        ] #print(outdgt[:])
 
  step:  8759  of:  8760  steps
 Trying specl
@@ -210,7 +210,7 @@ Made it to _specl_()
 
 ```
 - Notice, `ro` is different for every step in the loop, even though its not explicitly called/set at the beginning of the loop
-- manually setting `ro` to 99
+- After manually setting `ro` to 99:
 ```
  step:  8759  of:  8760  steps
 Trying specl
