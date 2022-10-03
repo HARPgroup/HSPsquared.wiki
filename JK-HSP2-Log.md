@@ -231,6 +231,7 @@ Made it to _specl_()
 - Currently assuming `RO` = actual withdrawals with availability considered
 - All names in ts: `['WIND', 'SOLRAD', 'PREC', 'POTEV', 'PLADFX2 1', 'PLADFX1 1', 'PKIF5', 'PKIF4', 'PKIF3', 'PKIF1', 'OXIF2', 'OXIF1', 'OUTDGT2', 'OUTDGT1', 'NUIF23 2', 'NUIF23 1', 'NUIF22 2', 'NUIF22 1', 'NUIF21 2', 'NUIF21 1', 'NUIF14', 'NUIF12', 'NUIF11', 'NUADFX3 1', 'NUADFX2 1', 'NUADFX1 1', 'IVOL', 'ISED3', 'ISED2', 'ISED1', 'IHEAT', 'GATMP', 'DEWTMP', 'CLOUD']`
 - All names in ui: `['uunits', 'steps', 'nrows', 'nodfv', 'nexits', 'errlen', 'delt', 'VOL', 'VCONFG', 'STCOR', 'OUTDG5', 'OUTDG4', 'OUTDG3', 'OUTDG2', 'OUTDG1', 'ODGTF5', 'ODGTF4', 'ODGTF3', 'ODGTF2', 'ODGTF1', 'ODFVF5', 'ODFVF4', 'ODFVF3', 'ODFVF2', 'ODFVF1', 'NOCGT', 'NEXITS', 'LKFG', 'LEN', 'KS', 'IRMINV', 'IREXIT', 'ICAT', 'FUNCT5', 'FUNCT4', 'FUNCT3', 'FUNCT2', 'FUNCT1', 'FTBW', 'DELTH', 'DB50', 'CPRI5', 'CPRI4', 'CPRI3', 'CPREC7', 'CPREC6', 'CPREC5', 'CPREC4', 'CPREC3', 'CPREC2', 'CPREC1', 'COLIN5', 'COLIN4', 'COLIN3', 'COLIN2', 'COLIN1', 'CFVOL3', 'CFVOL2', 'CFVOL1', 'CFVOL', 'CFRAC7', 'CFRAC6', 'CFRAC5', 'CFRAC4', 'CFRAC3', 'CFRAC2', 'CFRAC1', 'CEXIT4', 'CEXIT3', 'CEXIT2', 'CEXIT1', 'CEVAP5', 'CEVAP4', 'CEVAP3', 'CEVAP2', 'CEVAP1', 'CDEM2', 'CDEM1', 'AUX3FG', 'AUX2FG', 'AUX1FG']`
+   - Recall, `ui` is passed into `_hydr_`. `ui` is a dictionary: `ui = make_numba_dict(uci)`
 - HYDR/table columns: `"","index","DEP","IVOL","O1","O2","O3","OVOL1","OVOL2","OVOL3","PRSUPY","RO","ROVOL","SAREA","TAU","USTAR","VOL","VOLEV"`
 - Test Runs:
    - Raw, no changes: 
