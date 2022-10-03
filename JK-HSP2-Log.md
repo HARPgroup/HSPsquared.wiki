@@ -268,16 +268,16 @@ Made it to _specl_()
 ```
 step:  8759  of:  8760  steps
 Trying specl
-[83.55184937 -0.          0.        ]
-78.74899348493953
+OUTDGT[step, :] [83.55184937 -0.          0.        ]
+ro 78.74899348493953
 Made it to specl()
 Made it to _specl_()
-99.0
-83.55184936523438
-[83.55184937 -0.          0.        ]
-[83.55184937 99.          0.        ]
-78.74899348493953
-[83.55184937 99.          0.        ]
+ts['OUTDGT2'][step] 99.0
+ts['OUTDGT1'][step] 83.55184936523438
+OUTDGT[step, :] [83.55184937 -0.          0.        ]
+OUTDGT[step, :] [83.55184937 99.          0.        ]
+roseff 78.74899348493953
+outdgt[:] [83.55184937 99.          0.        ]
 ```
 - Findings in HYDR/table 
    - RO = O1 + O2 + O3
