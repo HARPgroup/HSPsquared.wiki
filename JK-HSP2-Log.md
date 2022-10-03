@@ -224,3 +224,51 @@ Made it to _specl_()
 ```
 - Verified that the values in `“RESULTS/RCHRES_R001/HYDR/table”` do in fact change, but not quite as expected 
   - See the output files `HYDR_table_v1.csv` vs `HYDR_table_v2.csv` (this one used the `ro = 99`)
+
+
+### Week of 10/3/22:
+- Added line to gitignore: `tests/testcbp/HSP2results/*.csv`
+- Currently assuming `RO` = actual withdrawals with availability considered
+```
+# Raw, no changes: 
+step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+83.55184936523438
+Made it to specl()
+Made it to _specl_()
+[-0.0, -0.0]
+[83.55184936523438, 83.55184936523438]
+[83.55184937 -0.          0.        ]
+83.55184936523438
+[83.55184937 -0.          0.        ]
+
+# inside SPECL.py: ts['OUTDGT2'][step] = 99
+step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+83.55184936523438
+Made it to specl()
+Made it to _specl_()
+99.0
+83.55184936523438
+[83.55184937 -0.          0.        ]
+83.55184936523438
+[83.55184937 -0.          0.        ]
+
+# in HYDR.py: **OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]**
+step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+78.74899348493953
+Made it to specl()
+Made it to _specl_()
+99.0
+83.55184936523438
+[83.55184937 -0.          0.        ]
+[83.55184937 99.          0.        ]
+78.74899348493953
+[83.55184937 99.          0.        ]
+```
+
+
