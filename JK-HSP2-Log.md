@@ -278,7 +278,7 @@ Made it to _specl_()
       - 9) OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]
       - 10) **OUTDGT[step, :]**: [83.55184937 99.          0.        ]
       - 11) **ro**: 78.74899348493953
-      - 12) **outdgt[:]**: [83.55184937 99.          0.        ]
+      - 12) `**outdgt[:]**: [83.55184937 99.          0.        ]`
 
 - Pass by reference vs. Pass by value
    - **When you pass an object into a function, you're passing a reference (a reference to that data in memory, not a copy)**
