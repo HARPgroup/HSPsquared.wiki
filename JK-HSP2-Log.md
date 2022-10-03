@@ -280,4 +280,6 @@ Made it to _specl_()
 [83.55184937 99.          0.        ]
 ```
 
-
+- Pass by reference vs. Pass by value
+   - **When you pass an object into a function, you're passing a reference (a reference to that data in memory, not a copy)**
+      - **If you change the data of that object, you’re changing the original object**
