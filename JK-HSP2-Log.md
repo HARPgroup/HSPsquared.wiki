@@ -278,7 +278,7 @@ print(ts['OUTDGT1'][step]): 83.55184936523438
 print(OUTDGT[step, :]): [83.55184937 -0.          0.        ]
 # OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]
 print(OUTDGT[step, :]): [83.55184937 99.          0.        ]
-**ro**: 78.74899348493953
+_ro_: 78.74899348493953
 print(outdgt[:]): [83.55184937 99.          0.        ]
 ```
 
