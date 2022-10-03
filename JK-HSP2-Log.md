@@ -265,6 +265,23 @@ Made it to _specl_()
 ```
    - In HYDR.py: `OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]`
       - Now in output h5 HYDR_table, `O2` = 99 for _many_ timesteps
+```
+step:  8759  of:  8760  steps
+Trying specl
+[83.55184937 -0.          0.        ]
+78.74899348493953
+Made it to specl()
+Made it to _specl_()
+99.0
+83.55184936523438
+[83.55184937 -0.          0.        ]
+[83.55184937 99.          0.        ]
+78.74899348493953
+[83.55184937 99.          0.        ]
+
+```
+
+
       - 1) step:  8759  of:  8760  steps
       - 2) Trying specl
       - 3) **OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
