@@ -266,21 +266,19 @@ Made it to _specl_()
    - In HYDR.py: `OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]`
       - Now in output h5 HYDR_table, `O2` = 99 for _many_ timesteps
       - 1) step:  8759  of:  8760  steps
-```
-Trying specl
-**OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
-**ro**: 78.74899348493953
-# specl(ui, ts, step, specactions)
-Made it to specl()
-Made it to _specl_()
-**ts['OUTDGT2'][step]**: 99.0
-**ts['OUTDGT1'][step]**: 83.55184936523438
-**OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
-# OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]
-**OUTDGT[step, :]**: [83.55184937 99.          0.        ]
-**ro**: 78.74899348493953
-**outdgt[:]**: [83.55184937 99.          0.        ]
-```
+      - 2) Trying specl
+      - 3) **OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
+      - 4) **ro**: 78.74899348493953
+      - 5) specl(ui, ts, step, specactions)
+         - Made it to specl()
+         - Made it to _specl_()
+      - 6) **ts['OUTDGT2'][step]**: 99.0
+      - 7) **ts['OUTDGT1'][step]**: 83.55184936523438
+      - 8) **OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
+      - 9) OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]
+      - 10) **OUTDGT[step, :]**: [83.55184937 99.          0.        ]
+      - 11) **ro**: 78.74899348493953
+      - 12) **outdgt[:]**: [83.55184937 99.          0.        ]
 
 - Pass by reference vs. Pass by value
    - **When you pass an object into a function, you're passing a reference (a reference to that data in memory, not a copy)**
