@@ -268,18 +268,18 @@ Made it to _specl_()
 ```
 step:  8759  of:  8760  steps
 Trying specl
-print(OUTDGT[step, :]): [83.55184937 -0.          0.        ]
-print(ro): 78.74899348493953
+**OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
+**ro**: 78.74899348493953
 # specl(ui, ts, step, specactions)
 Made it to specl()
 Made it to _specl_()
-print(ts['OUTDGT2'][step]): 99.0
-print(ts['OUTDGT1'][step]): 83.55184936523438
-print(OUTDGT[step, :]): [83.55184937 -0.          0.        ]
+**ts['OUTDGT2'][step]**: 99.0
+**ts['OUTDGT1'][step]**: 83.55184936523438
+**OUTDGT[step, :]**: [83.55184937 -0.          0.        ]
 # OUTDGT[step, :] = [ts['OUTDGT1'][step], ts['OUTDGT2'][step], 0.0]
-print(OUTDGT[step, :]): [83.55184937 99.          0.        ]
-_ro_: 78.74899348493953
-print(outdgt[:]): [83.55184937 99.          0.        ]
+**OUTDGT[step, :]**: [83.55184937 99.          0.        ]
+**ro**: 78.74899348493953
+**outdgt[:]**: [83.55184937 99.          0.        ]
 ```
 
 - Pass by reference vs. Pass by value
