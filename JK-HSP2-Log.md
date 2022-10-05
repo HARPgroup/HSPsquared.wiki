@@ -286,3 +286,8 @@ outdgt[:] [83.55184937 99.          0.        ]
    - **When you pass an object into a function, you're passing a reference (a reference to that data in memory, not a copy)**
       - **If you change the data of that object, you’re changing the original object**
    - Verified that changing a value on the `ts` dict object within `_specl_` automatically alters the ts object within `hydr()`
+
+
+***
+
+- session
