@@ -290,4 +290,31 @@ outdgt[:] [83.55184937 99.          0.        ]
 
 ***
 
-- session
+- slicing np arrays makes a difference: https://github.com/HARPgroup/HSPsquared/issues/20
+- O3 could be a reservoir thing
+- They have exits - sometimes exits represent withdrawals, sometimes they represent releases
+   - so those exits might get mapped over to an O
+- confirmed OVOL3 is the outflow from the reach to the next downstream segment
+   - OVOL1 2 and 3 are all flows out of the reach
+- makes sense that’s overwriting it because that happens after specl
+   - the Os are exits
+   - O1 is exit 1, O2 is exit 2
+   - RO:
+   - ROVOL:
+- O2 goes from 99 to O, this can happen, the Os get modified if there’s not enough water in the reach
+- O1 + O2 + is the satisfied demand
+   - It satisfies the withdrawal “outflow” before the flow out of the reach (makes sense)
+- OD is the outflow demand
+   - either by way of the ftable geom
+   - or the requested demands
+- Lowercase o in the code is an array of O1 + O2 + O3
+- Nexit in the uci represents the total number of exits (3 in this case)
+   - it relates to OD1 OD2 OD3
+-  irrigation withdrawals is a separate operation, CBP doesn’t use that, its there from the original HSPF developed in the 70s
+   - recall CBP model != HSPF
+- Next: 
+   - Try setting OUTDGT in a way that allows us to modify in in ts (~ line 73 in HYDR)
+- If there’s *** anywhere on a line in HSPF, that whole line is a comment
+   - SO line 51 are the only values that matter in the uci
+- Line 78 in HYDR.py is checking those flags
+- Then the next test is - does modifying this actually modify the value in ts
