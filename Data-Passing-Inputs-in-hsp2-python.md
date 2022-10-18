@@ -1,9 +1,9 @@
 See Model Inputs work  #30
 ### Tasks
-- [x] identify uci and data table variables used in main.py and pass to domain specific functions (see **Data Passing in main.py**)
-- [x] Document `numpy/numba` code library data array passing methods -- see **Passing data in `numpy/numba`**
-- [x] Parse and store special action definition in h5 data structure see #24
-- [x] Can we set values in the `TIMESERIES/`, such as `TIMESERIES/OBJECTS/ELEMENTS/[element id or pid]`? YES.  See many variants below in operating on `ts` dictionary
+- Identify uci and data table variables used in main.py and pass to domain specific functions (see **Data Passing in main.py**)
+- Document `numpy/numba` code library data array passing methods -- see **Passing data in `numpy/numba`**
+- Parse and store special action definition in h5 data structure see #24
+- Can we set values in the `TIMESERIES/`, such as `TIMESERIES/OBJECTS/ELEMENTS/[element id or pid]`? YES.  See many variants below in operating on `ts` dictionary
 
 ### Passing data in `numpy/numba`
 Cross-object/process data access
