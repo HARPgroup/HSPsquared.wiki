@@ -46,3 +46,8 @@ if operation not in ['COPY','GENER']:
                     else:                    
                         errors, errmessages = function(io_manager, siminfo, ui, ui_oxrx, ui_nutrx, ui_plank, ui_phcarb, ts, monthdata)
 ```
+
+### Numba: "Numba makes Python code fast"
+- Understanding numba and the @njit decorator 
+   - Excerpt from RESPEC HSPsquared documentation _"The reason for the two functions levels is that Numba does not compile all Python language constructs, any Pandas functions, and some Numpy library functions. So the top level function, `snow()` for example, can be arbitrary Python, Pandas and Numpy code which prepares data to be used by the second level code like `_snow_( )`. The second level code and all routines called by it must be compatible with Numba so that the code can be compiled. Any violation of Numba constraints will prohibit the compilation and force the code to run a Python speed."_
+      - https://github.com/respec/HSPsquared/wiki/HSP2_Design_Details#basic-information
