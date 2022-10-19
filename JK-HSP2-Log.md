@@ -319,8 +319,7 @@ outdgt[:] [83.55184937 99.          0.        ]
 - Line 78 in HYDR.py is checking those flags
 - Then the next test is - does modifying this actually modify the value in ts
 
---- 
-10/19/22
+### Week of 10/19/22: 
 - develop is essentially respec's beta version branch 
    - they do their development on branches, then pull request to develop branch, then pull request to master
 - Made "initial" pull request from HARPgroup/specl -> respec/develop: https://github.com/respec/HSPsquared/pull/104
