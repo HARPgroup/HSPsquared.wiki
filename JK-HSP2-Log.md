@@ -318,3 +318,8 @@ outdgt[:] [83.55184937 99.          0.        ]
    - SO line 51 are the only values that matter in the uci
 - Line 78 in HYDR.py is checking those flags
 - Then the next test is - does modifying this actually modify the value in ts
+
+--- 
+- develop is essentially respec's beta version branch 
+   - they do their development on branches, then pull request to develop branch, then pull request to master
+
