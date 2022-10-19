@@ -1,2 +1,0 @@
-- develop is essentially respec's beta version branch 
-   - they do their development on branches, then pull request to develop branch, then pull request to master
