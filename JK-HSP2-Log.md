@@ -351,3 +351,11 @@ outdgt[:] [83.55184937 99.          0.        ]
 - **configuration.py is where we should be loading the specl.py
 - Will keep tinkering
    - One option, take a copy of that good commit and sequentially put in our changes
+
+
+Afternoon: 
+- Create a new branch from an existing branch
+   - `git checkout -b [to_branch_name] [from_branch_name]`
+- I made a new branch that is an exact copy of the master, and it compiles
+   - specl_11.2.22 
+
