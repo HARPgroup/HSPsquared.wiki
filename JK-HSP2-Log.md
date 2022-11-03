@@ -325,3 +325,29 @@ outdgt[:] [83.55184937 99.          0.        ]
 - Made "initial" pull request from HARPgroup/specl -> respec/develop: https://github.com/respec/HSPsquared/pull/104
 
 
+### 11/2/22 (Tackling issue installing non-master branches of HSPsquared):
+- Last time Rob linked python 3.9
+   - Was pointing to 3.8 with a symbolic link, and is now pointing to 3.9
+   - https://github.com/HARPgroup/HSPsquared/issues/9#issuecomment-1300411794
+   - The `ls -lhrt` line for python3 should show the link between the 2
+- Python3 -V
+- Have to sudo when installing packages, otherwise it’ll do it in your local environment
+- `sudo pip install .` (Works from within the HSPsquared directory)
+- Rob IS able to install with the main branch BUT not the develop branch
+   - I verified this is the same on my machine too
+- environment_dev.til calls updated versions of the packages
+   - One thing to try is updating our packages
+- Hints for Linux
+   - diff file name file name
+   - This will show differences if there are any
+   - similarly, git diff will show you all the changes you’ve made
+   - remove a directory with rm -Rf testcbp
+   - cp FROM TO
+- Unlikely our pushed updates would be causing this (the PSA branch and the SPECL)
+   - This was the flow of branch merges we did
+      - Specl -> psa -> develop
+- Git checkout (commit id)
+   - Using this method we compared earlier commits and then tried to reinstall hsp2 till it worked
+- **configuration.py is where we should be loading the specl.py
+- Will keep tinkering
+   - One option, take a copy of that good commit and sequentially put in our changes
