@@ -359,3 +359,11 @@ Afternoon:
 - I made a new branch that is an exact copy of the master, and it compiles
    - specl_11.2.22 
 
+
+### 11/9/22
+- Next steps: 
+   - We want to modify ts dictionary values without resetting ts
+   - Within SPECL, change value of outdgt2
+   - Look at old branch, review progress, attempt to that within the specl function
+      - RB will set up his equation function to do this
+   - We know how to modify the ts variable, Now we need to know how to modify the state variable (outdgt)
