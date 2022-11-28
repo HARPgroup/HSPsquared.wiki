@@ -367,3 +367,6 @@ Afternoon:
    - Look at old branch, review progress, attempt to that within the specl function
       - RB will set up his equation function to do this
    - We know how to modify the ts variable, Now we need to know how to modify the state variable (outdgt)
+
+### 11/28/22
+- https://github.com/HARPgroup/HSPsquared/issues/31#issuecomment-1329634330
